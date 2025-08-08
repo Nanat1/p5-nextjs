@@ -23,7 +23,6 @@ const P5MouseDraw: React.FC = () => {
 
         const wid = 1040;
         const hei = 1040;
-        const txtn = "MY ";
         const txt = "THROUGH ME THE WAY INTO THE SUFFERING CITY, " +
             "THROUGH ME THE WAY TO THE ETERNAL PAIN, " +
             "THROUGH ME THE WAY THAT RUNS AMONG THE LOST. " +
@@ -33,7 +32,6 @@ const P5MouseDraw: React.FC = () => {
             "BEFORE ME NOTHING BUT ETERNAL THINGS " +
             "WERE MADE, AND I ENDURE ETERNALLY. " +
             "ABANDON EVERY HOPE, WHO ENTER HERE.";
-        const txtp = "If we can decide before the beginning of our life / What shall all our tears be for in our time / Could we have earned a better ending than assigned / If we can find happiness and peace, knowing our limits / Not seeking changes just sustaining our life / Then we won’t regret so much of wasting our time"
 
         // another way to write "async function loadP5() {}"
         const loadP5 = async () => {
@@ -46,9 +44,10 @@ const P5MouseDraw: React.FC = () => {
                 const spaceH = spaceW + 20;
                 const size = 80;
                 let mouseIsPressed = false;
-                const w = [];
-                const h = [];
-                let customFont;
+                const w: number[] = [];
+                const h: number[] = [];
+
+                let customFont = p.loadFont('/fonts/JetBrainsMono-Bold.ttf');
 
                 // The preload() function has been removed in p5.js 2.0
                 // p.preload = () => {
